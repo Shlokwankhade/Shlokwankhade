@@ -11,8 +11,9 @@ Email Me 👉 ✉️ **shlokwankhede7@gmail.com** For Collaboration/Project or A
 - 📫 **How to reach me:** shlokwankhede77@gmail.com
 - 😄 **Pronouns:** Shlokiee 😉
 - ⚡ **Fun fact:** I Love Tech and Tech Love Me
+- 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/shlok-wankhede-3a5218269/) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://www.youtube.com/@Shlok_Wankhede) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shlokankhede77@gmail.com) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shlok-wankhede-3a5218269/) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://www.youtube.com/@Shlok_Wankhede) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shlokwankhede7@gmail.com)
 
 
 <!-- Snake Game Repo View -->
