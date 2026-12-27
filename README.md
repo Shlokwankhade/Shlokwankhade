@@ -1,7 +1,7 @@
 # 💫 Hi 👋, I'm Shlok Wankhede
 **A passionate Software Engineer || Full Stack Java Developer **
 
-Email Me 👉 ✉️ **shlokwankhede7@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+Email Me 👉 ✉️ **shlokwankhede77@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
 - 🔭 **I’m currently working on:** Building scalable Microservices using **Spring Boot** and **React**.
 - 🌱 **I’m currently learning:** Java Full Stack (Spring Boot, Hibernate, REST APIs), Oracle Java SE 17 certification prep, and DSA
