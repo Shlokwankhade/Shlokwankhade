@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Hi%20%F0%9F%91%8B%2C%20I'm%20Shlok%20Wankhede&fontSize=40&animation=fadeIn" width="100%" alt="Hi, I'm Shlok Wankhede" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Hi%20%F0%9F%91%8B%2C%20I'm%20Shlok%20Wankhede&fontSize=40&animation=fadeIn" width="100%" alt="Hii, I'm Shlok Wankhede" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Software+Engineer;Full+Stack+Java+Developer;Open+to+SDE-1+Roles" alt="Typing animation" />
 
