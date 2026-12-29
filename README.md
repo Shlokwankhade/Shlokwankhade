@@ -11,7 +11,7 @@
 Email Me 👉 ✉️ **shlokwankhede77@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
 - 🔭 **I’m currently working on:** Building scalable Microservices using **Spring Boot** and **React**.
-- 🌱 **I’m currently learning:** Java Full Stack (Spring Boot, Hibernate, REST APIs), Oracle Java SE 17 certification prep, and DSA
+- 🌱 **I’m currently learning:** Java Full Stack (Spring Boot, Hibernate, REST APIs) and DSA
 - 👯 **I’m looking to collaborate on:** Open Source **Java** projects or Full Stack Web Application
 - 🤔 **I’m looking for help with:** System design, Spring Boot best practices, and cracking SDE-1 / Java Full Stack interviews
 - 💬 **Ask me about:** Java, Spring Boot, REST APIs, React, or Tech Support.
